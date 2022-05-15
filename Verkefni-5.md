@@ -1,0 +1,1 @@
+Verkefni 5 er framhald af söguþráði Verkefni 4 þar sem spilari er að hjálpa froskinum Jambi að laga vélmennin svo hann geti verið í friði.
